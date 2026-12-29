@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+matplotlib
+reportlab
+streamlit-autorefresh
+pydeck
+folium
+streamlit-folium
+openpyxl>=3.1.5
+tzdata

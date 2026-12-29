@@ -1,0 +1,26 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+data/*.db
+data/*.db-*
+data/uploads/
+tests/.tmp/
+
+.idea/
+.vscode/
+
+OUTPUTS/reports/*.pdf
+outputs/reports/*.pdf
+
+.env
+
+.DS_Store
+
+# Local private maintenance artifacts
+backups/
+.venv-1/
+streamlit-server*.log
+PRESENTATION_RESET_RESULT.json
